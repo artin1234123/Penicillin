@@ -1,0 +1,16 @@
+Penicillin 1.6.0
+
+Draw on your Windows desktop with a mouse or Windows Ink pen. This release adds six tools and settings for writing, teaching and working through equations.
+
+- Pause for three seconds at the end of a pen stroke to connect its first and last points with a straight line. Keep dragging to adjust the endpoint.
+- Double-click Line and enable Magnetic snapping to attach either end to nearby line or arrow endpoints and shape edges. For a tangent, start outside a circle and approach the point of contact.
+- Assign single-key shortcuts such as E for the eraser. These work inside Penicillin, so you can still type in other apps.
+- Open Shapes for f(x), circles, squares and rectangles. Double-click Shapes to set width, opacity and one of seven line patterns for shapes and curves.
+- Double-click Laser to choose a delay from 0.5 to 30 seconds before all laser marks disappear.
+- Open Calculator → Quadratic... to solve ax² + bx + c = 0 and copy the results.
+
+Windows x64
+
+Close the previous version, extract Penicillin-v1.6.0-windows-x64.zip and run Penicillin.exe. Penicillin reads earlier tool preferences and saves the new settings in tools-v16.txt. Existing .bzink drawings and library entries are supported.
+
+See START-HERE-FA.txt for the Persian quick guide and VALIDATION.md for the test record. Annotation targets the primary monitor.

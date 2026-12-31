@@ -1,0 +1,49 @@
+# Compilers, generated build trees and test output
+/build*/
+/out/
+/cmake-build*/
+/CMakeFiles/
+/CMakeCache.txt
+/cmake_install.cmake
+/CTestTestfile.cmake
+/Testing/
+/compile_commands.json
+*.exe
+*.dll
+*.o
+*.obj
+*.res
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.a
+
+# Local toolchains, release archives and staging
+/.toolchain/
+/toolchain/
+/release/
+/release-staging*/
+/*.zip
+
+# Local annotation profiles and temporary files
+/qa*/
+/profile*/
+/test-profile*/
+/test-temp/
+/recovery.bzink*
+/settings.txt
+/shortcuts.txt
+/tools-v*.txt
+/library/
+*.tmp
+*.log
+
+# Local editor/runtime state
+/.vs/
+/.codex*/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+Desktop.ini
